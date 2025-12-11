@@ -1,0 +1,141 @@
+M1;1;VOROSMARTY_TER;Vorosmarty ter
+M1;2;DEAK_FERENC_TER;Deak Ferenc ter
+M1;3;BAJCSY_ZSILINSZKY_UT;Bajcsy-Zsilinszky ut
+M1;4;OPERA;Opera
+M1;5;OKTOGON;Oktogon
+M1;6;VOROSMARTY_UTCA;Vorosmarty utca
+M1;7;KODALY_KOROND;Kodaly korond
+M1;8;BAJZA_UTCA;Bajza utca
+M1;9;HOSOK_TERE;Hosok tere
+M1;10;SZECHENYI_FURDO;Szechenyi furdo
+M1;11;MEXIKOI_UT;Mexikoi ut
+#---
+M2;1;ORS_VEZER_TERE;Ors vezer tere
+M2;2;PILLANGO_UTCA;Pillango utca
+M2;3;PUSKAS_FERENC_STADION;Puskas Ferenc Stadion
+M2;4;KELETI_PALYAUDVAR;Keleti palyaudvar
+M2;5;BLAHA_LUJZA_TER;Blaha Lujza ter
+M2;6;ASTORIA;Astoria
+M2;7;DEAK_FERENC_TER;Deak Ferenc ter
+M2;8;KOSSUTH_LAJOS_TER;Kossuth Lajos ter
+M2;9;BATTHYANY_TER;Batthyany ter
+M2;10;SZELL_KALMAN_TER;Szell Kalman ter
+M2;11;DELI_PALYAUDVAR;Deli palyaudvar
+#---
+M3;1;UJPEST_KOZPONT;Ujpest-kozpont
+M3;2;UJPEST_VAROSKAPU;Ujpest-varoskapu
+M3;3;GYONGYOSI_UTCA;Gyongyosi utca
+M3;4;FORGACH_UTCA;Forgach utca
+M3;5;GONCZ_ARPAD_VKP;Goncz Arpad varoskozpont
+M3;6;DOZSA_GYORGY_UT;Dozsa Gyorgy ut
+M3;7;LEHEL_TER;Lehel ter
+M3;8;NYUGATI_PALYAUDVAR;Nyugati palyaudvar
+M3;9;ARANY_JANOS_UTCA;Arany Janos utca
+M3;10;DEAK_FERENC_TER;Deak Ferenc ter
+M3;11;FERENCIEK_TERE;Ferenciek tere
+M3;12;KALVIN_TER;Kalvin ter
+M3;13;CORVIN_NEGYED;Corvin-negyed
+M3;14;SEMMELWEIS_KLINIKAK;Semmelweis Klinikak
+M3;15;NAGYVARAD_TER;Nagyvarad ter
+M3;16;NEPLIGET;Nepliget
+M3;17;ECSERI_UT;Ecseri ut
+M3;18;POTTYOS_UTCA;Pottyos utca
+M3;19;HATAR_UT;Hatar ut
+M3;20;KOBANYA_KISPEST;Kobanya-Kispest
+#---
+M4;1;KELENFOLD_VASUTALLOMAS;Kelenfold vasutallomas
+M4;2;BIKAS_PARK;Bikas park
+M4;3;UJBUDA_KOZPONT;Ujbuda-kozpont
+M4;4;MORICZ_ZSIGMOND_KORTER;Moricz Zsigmond korter
+M4;5;SZENT_GELLERT_TER;Szent Gellert ter - Muegyetem
+M4;6;FOVAM_TER;Fovam ter
+M4;7;KALVIN_TER;Kalvin ter
+M4;8;RAKOCZI_TER;Rakoczi ter
+M4;9;II_JANOS_PAL_PAPA_TER;II. Janos Pal papa ter
+M4;10;KELETI_PALYAUDVAR;Keleti palyaudvar
+#---
+4;1;UJBUDA_KOZPONT;Ujbuda-kozpont
+4;2;BUDAFOKI_UT_KARINTHY_FRIGYES_UT;Budafoki ut / Szeremi sor
+4;3;PETOFI_HID_BUDAI_HIDFO;Petofi hid, budai hidfo
+4;4;BORAROS_TER;Boraros ter
+4;5;MESTER_UTCA_FERENC_KORUT;Mester utca / Ferenc korut
+4;6;CORVIN_NEGYED;Corvin-negyed
+4;7;HARMINCKETTESEK_TERE;Harminckettesek tere
+4;8;RAKOCZI_TER;Rakoczi ter
+4;9;BLAHA_LUJZA_TER;Blaha Lujza ter
+4;10;WESSELENYI_UTCA_ERZSEBET_KORUT;Wesselenyi utca / Erzsebet korut
+4;11;KIRALY_UTCA_ERZSEBET_KORUT;Kiraly utca / Erzsebet korut
+4;12;OKTOGON;Oktogon
+4;13;NYUGATI_PALYAUDVAR;Nyugati palyaudvar
+4;14;JASZAI_MARI_TER;Jaszai Mari ter
+4;15;MARGITSZIGET_MARGIT_HID;Margitsziget / Margit hid
+4;16;MARGIT_HID_BUDAI_HIDFO;Margit hid, budai hidfo
+4;17;MECHWART_LIGET;Mechwart liget
+4;18;SZENA_TER;Szena ter
+4;19;SZELL_KALMAN_TER;Szell Kalman ter
+#---
+6;1;MORICZ_ZSIGMOND_KORTER;Moricz Zsigmond korter
+6;2;BUDAFOKI_UT_KARINTHY_FRIGYES_UT;Budafoki ut / Karinthy Frigyes ut
+6;3;PETOFI_HID_BUDAI_HIDFO;Petofi hid, budai hidfo
+6;4;BORAROS_TER;Boraros ter
+6;5;MESTER_UTCA_FERENC_KORUT;Mester utca / Ferenc korut
+6;6;CORVIN_NEGYED;Corvin-negyed
+6;7;HARMINCKETTESEK_TERE;Harminckettesek tere
+6;8;RAKOCZI_TER;Rakoczi ter
+6;9;BLAHA_LUJZA_TER;Blaha Lujza ter
+6;10;WESSELENYI_UTCA_ERZSEBET_KORUT;Wesselenyi utca / Erzsebet korut
+6;11;KIRALY_UTCA_ERZSEBET_KORUT;Kiraly utca / Erzsebet korut
+6;12;OKTOGON;Oktogon
+6;13;NYUGATI_PALYAUDVAR;Nyugati palyaudvar
+6;14;JASZAI_MARI_TER;Jaszai Mari ter
+6;15;MARGITSZIGET_MARGIT_HID;Margitsziget / Margit hid
+6;16;MARGIT_HID_BUDAI_HIDFO_H;Margit hid, budai hidfo H
+6;17;MECHWART_LIGET;Mechwart liget
+6;18;SZENA_TER;Szena ter
+6;19;SZELL_KALMAN_TER;Szell Kalman ter
+#---
+49;1;KELENFOLD_VASUTALLOMAS;Kelenfold vasutallomas
+49;2;SZENT_GELLERT_TEMPL0M;Szent Gellert-templom
+49;3;CSOKA_UTCA_KARINTHY_SZINHAZ;Csoka utca (Karinthy Szinhaz)
+49;4;KAROLINA_UT;Karolina ut
+49;5;KOSZTOLANYI_DEZSO_TER;Kosztolanyi Dezso ter
+49;6;MORICZ_ZSIGMOND_KORTER;Moricz Zsigmond korter
+49;7;GARDONYI_TER;Gardonyi ter
+49;8;SZENT_GELLERT_TER;Szent Gellert ter - Muegyetem
+49;9;FOVAM_TER;Fovam ter
+49;10;KALVIN_TER;Kalvin ter
+49;11;ASTORIA;Astoria
+49;12;DEAK_FERENC_TER;Deak Ferenc ter
+#---
+2;1;KOZVAGOHID;Kozvagohid
+2;2;MUPA_NEMZETI_SZINHAZ;Mupa - Nemzeti Szinhaz
+2;3;HALLER_UTCA_SOROKSARI_UT;Haller utca / Soroksari ut
+2;4;BORAROS_TER;Boraros ter
+2;5;ZSIL_UTCA;Zsil utca
+2;6;FOVAM_TER;Fovam ter
+2;7;MARC_I5_TER;Marcius 15. ter
+2;8;VIGADO_TER;Vigado ter
+2;9;EOTVOS_TER;Eotvos ter
+2;10;KOSSUTH_LAJOS_TER;Kossuth Lajos ter
+2;11;ORSZAGHAZ_LATOGATOKOZPONT;Orszaghaz, latogatokozpont
+2;12;JASZAI_MARI_TER;Jaszai Mari ter
+#---
+19;1;BECSI_UT_VOROSVARI_UT;Becsi ut / Vorosvari ut
+19;2;KOLOSY_TER;Kolosy ter
+19;3;ZSIGMOND_TER;Zsigmond ter
+19;4;KOMJADI_BELA_USZODA;Komjadi Bela uszoda
+19;5;MARGIT_HID_BUDAI_HIDFO;Margit hid, budai hidfo
+19;6;BEM_JOZSEF_TER;Bem Jozsef ter
+19;7;BATTHYANY_TER;Batthyany ter
+19;8;HALASZ_UTCA;Halasz utca
+19;9;CLARK_ADAM_TER;Clark Adam ter
+19;10;VARKERT_BAZAR;Varkert Bazar
+19;11;RUDAS_GYOGYFURDO;Rudas Gyogyfurdo
+19;12;DOBRENTEI_TER;Dobrentei ter
+19;13;SZENT_GELLERT_TER;Szent Gellert ter - Muegyetem
+19;14;GARDONYI_TER;Gardonyi ter
+19;15;MORICZ_ZSIGMOND_KORTER;Moricz Zsigmond korter
+19;16;UJBUDA_KOZPONT;Ujbuda-kozpont
+19;16;KAROLINA_UT;Karolina ut
+19;17;KOSZTOLANYI_DEZSO_TER;Kosztolanyi Dezso ter
+19;18;KELENFOLD_VASUTALLOMAS;Kelenfold vasutallomas
